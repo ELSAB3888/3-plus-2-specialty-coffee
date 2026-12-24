@@ -147,7 +147,6 @@ export function useFeaturedProducts() {
         const featured = data
           .filter((p) => p.is_visible && p.is_featured)
           .sort((a, b) => a.display_order - b.display_order)
-          .slice(0, 6)
           .map((p) => ({
             ...p,
             sizes: [...p.sizes].sort((a, b) => a.display_order - b.display_order),
