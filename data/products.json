@@ -3510,5 +3510,173 @@
     "extra_ids": [],
     "created_at": "2026-12-24T12:12:14.417Z",
     "updated_at": "2026-12-24T12:12:14.417Z"
+  },
+  {
+    "id": "59058146-af40-496a-a542-6c3cd9e73d21",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Cookies Hot Chocolate",
+    "name_ar": "هوت شوكليت بالكوكيز",
+    "description_en": "A rich and creamy hot chocolate made with smooth chocolate and fresh milk, topped with whipped cream, chocolate drizzle, and crunchy chocolate chip cookie crumbs.",
+    "description_ar": "هوت شوكليت غني وكريمي مصنوع من الشوكولاتة والحليب الطازج، مزين بالكريمة المخفوقة وصوص الشوكولاتة وقطع الكوكيز المقرمشة.",
+    "image": "/images/products/storage-1798115298484-rq1eqv.png",
+    "image_url": "/images/products/storage-1798115298484-rq1eqv.png",
+    "image_url_original": null,
+    "display_order": 123,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "ee353fb7-dd0b-49be-95e6-cb912dd0bb3c",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 150,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:28:32.862Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:28:32.862Z",
+    "updated_at": "2026-12-24T12:28:32.862Z"
+  },
+  {
+    "id": "d22e7738-8b00-4e46-b6e9-1657fd4d7f12",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Crème Brûlée Hot Chocolate",
+    "name_ar": "هوت شوكليت كريم بروليه",
+    "description_en": "A rich and creamy hot chocolate made with smooth chocolate and fresh milk, topped with a generous layer of delicious Crème Brûlée cream for a smooth and indulgent finish.",
+    "description_ar": "هوت شوكليت غني وكريمي مصنوع من الشوكولاتة والحليب الطازج، ومغطى بطبقة سخية من كريمة الكريم بروليه اللذيذة، لتمنحه قوامًا ناعمًا ومذاقًا مميزًا.",
+    "image": "/images/products/storage-1798115644563-y4ovm3.jpeg",
+    "image_url": "/images/products/storage-1798115644563-y4ovm3.jpeg",
+    "image_url_original": null,
+    "display_order": 124,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "1284ea58-1220-4587-ac91-8a5e2463a319",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 150,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:34:07.827Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:34:07.827Z",
+    "updated_at": "2026-12-24T12:34:07.827Z"
+  },
+  {
+    "id": "cefc9f39-9d40-4579-a971-0312a58931ac",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Dirty Hot Chocolate",
+    "name_ar": "ديرتي هوت شوكليت",
+    "description_en": "A rich and creamy hot chocolate blended with fresh milk and topped with a shot of freshly extracted espresso, creating a delicious balance of deep chocolate and bold coffee flavors.",
+    "description_ar": "هوت شوكليت غني وكريمي ممزوج بالحليب الطازج، ومضاف إليه شوت إسبريسو طازج، ليجمع بين مذاق الشوكولاتة الغني ونكهة القهوة القوية.",
+    "image": "/images/products/storage-1798115775520-qunkw7.jpeg",
+    "image_url": "/images/products/storage-1798115775520-qunkw7.jpeg",
+    "image_url_original": null,
+    "display_order": 125,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "b65ba53c-9740-4650-8a1c-5721ad0900cb",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 180,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:36:16.819Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:36:16.819Z",
+    "updated_at": "2026-12-24T12:36:16.819Z"
+  },
+  {
+    "id": "4a0a4db7-4537-4a70-8060-6d116e77433b",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Hot Chocolate Tiramisu",
+    "name_ar": "هوت شوكليت تيراميسو",
+    "description_en": "A rich and creamy hot chocolate made with smooth chocolate and fresh milk, topped with a delicious piece of classic tiramisu for an indulgent combination of chocolate and coffee flavors.",
+    "description_ar": "هوت شوكليت غني وكريمي مصنوع من الشوكولاتة والحليب الطازج، ومزين بقطعة تيراميسو كلاسيكية لذيذة فوقه، لتجمع بين مذاق الشوكولاتة والقهوة في تجربة مميزة.",
+    "image": "/images/products/storage-1798116007362-0a28d9.jpeg",
+    "image_url": "/images/products/storage-1798116007362-0a28d9.jpeg",
+    "image_url_original": null,
+    "display_order": 126,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "01e51e80-8b95-4627-8cc5-c6ca5837100c",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 180,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:40:13.435Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:40:13.435Z",
+    "updated_at": "2026-12-24T12:40:13.435Z"
+  },
+  {
+    "id": "03bce777-dec6-449f-9b47-ec70515c394e",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Marshmallow Hot Chocolate",
+    "name_ar": "هوت شوكليت مارشميلو",
+    "description_en": "A rich and creamy hot chocolate made with smooth chocolate and fresh milk, topped with a generous layer of whipped cream and soft marshmallows for a deliciously sweet finish.",
+    "description_ar": "هوت شوكليت غني وكريمي مصنوع من الشوكولاتة والحليب الطازج، تعلوه طبقة سخية من الكريمة المخفوقة، ومزين بقطع المارشميلو الطرية فوق الكريمة.",
+    "image": "/images/products/storage-1798116325959-i7plx5.jpeg",
+    "image_url": "/images/products/storage-1798116325959-i7plx5.jpeg",
+    "image_url_original": null,
+    "display_order": 127,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "67ae356b-c617-456f-847d-374f5065b6b4",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 130,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:46:08.067Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:46:08.067Z",
+    "updated_at": "2026-12-24T12:46:08.067Z"
+  },
+  {
+    "id": "25ae1086-783b-4fc9-ac42-0d1efd5cd5eb",
+    "category_id": "8931c5eb-3764-4c0f-b916-3909e523458d",
+    "name_en": "Strawberry Hot Chocolate",
+    "name_ar": "هوت شوكليت بالفراولة",
+    "description_en": "A smooth and creamy hot chocolate made with rich chocolate and fresh milk, combined with a sweet strawberry flavor for a delicious fruity twist.",
+    "description_ar": "هوت شوكليت ناعم وكريمي مصنوع من الشوكولاتة الغنية والحليب الطازج، مع نكهة الفراولة الحلوة التي تضيف لمسة فاكهية مميزة.",
+    "image": "/images/products/storage-1798116519639-gln3s6.jpeg",
+    "image_url": "/images/products/storage-1798116519639-gln3s6.jpeg",
+    "image_url_original": null,
+    "display_order": 128,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "4659c795-197e-489d-9e32-7a74bee505ec",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 130,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:48:43.754Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:48:43.754Z",
+    "updated_at": "2026-12-24T12:48:43.754Z"
   }
 ]
