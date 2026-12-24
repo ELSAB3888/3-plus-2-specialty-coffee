@@ -71,15 +71,16 @@
         "id": "60c529a1-9c15-47e4-a097-1aa545e88bbb",
         "label_en": "Standard",
         "label_ar": "حجم قياسي",
-        "price": 140,
+        "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:30:08.963981+00:00"
+        "created_at": "2026-12-24T12:02:38.269Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-12-24T12:02:38.269Z",
+    "image_url": "/images/products/storage-1791646194884-w5j7s6.jpeg"
   },
   {
     "id": "10101010-1010-1010-1010-101010101010",
@@ -1363,15 +1364,16 @@
         "id": "293b6ebb-3df8-44b1-9d3b-fbb22b3a5cbe",
         "label_en": "Standard",
         "label_ar": "حجم قياسي",
-        "price": 90,
+        "price": 80,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:11:06.426778+00:00"
+        "created_at": "2026-12-24T12:04:26.328Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:11:06.076211+00:00",
-    "updated_at": "2026-10-10T16:11:06.076211+00:00"
+    "updated_at": "2026-12-24T12:04:26.328Z",
+    "image_url": "/images/products/storage-1791648654750-vkuuxo.jpeg"
   },
   {
     "id": "556eb6be-9a8b-421b-af51-372e5acb8bca",
@@ -1393,12 +1395,13 @@
         "price": 90,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:12:06.387717+00:00"
+        "created_at": "2026-12-24T12:05:36.165Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:12:06.071239+00:00",
-    "updated_at": "2026-10-10T16:12:06.071239+00:00"
+    "updated_at": "2026-12-24T12:05:36.165Z",
+    "image_url": "/images/products/storage-1791648697208-vdm5vl.jpeg"
   },
   {
     "id": "0acdfb00-a503-4f7a-a8ae-399aecbbab93",
@@ -2538,11 +2541,11 @@
   {
     "id": "18fab71e-89d4-46b7-97a7-bb54921d1ce6",
     "category_id": "bb56fd46-9d48-4387-a31c-16e5504d2630",
-    "name_en": "Dark Chocolate Waffle",
-    "name_ar": "وافل بالشوكولاتة الداكنة",
-    "description_en": "A golden waffle topped with rich dark chocolate sauce for a deliciously indulgent dessert.",
-    "description_ar": "وافل ذهبي مغطى بصوص الشوكولاتة الداكنة الغني، لعشاق الحلويات بطعم الشوكولاتة المميز.",
-    "image": "/images/products/storage-1791804516473-l3p5ul.jpeg",
+    "name_en": "Pistachio Waffle",
+    "name_ar": "وافل بالفستق",
+    "description_en": "A freshly baked golden Belgian waffle, generously topped with smooth and creamy pistachio sauce",
+    "description_ar": "وافل بلجيكي طازج بلونه الذهبي وقوامه المقرمش، مغطى بصوص الفستق الكريمي الغني",
+    "image": "/images/products/storage-1798114754217-7mwt5g.png",
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791804516473-l3p5ul.jpeg",
     "display_order": 88,
     "is_visible": true,
@@ -2552,15 +2555,16 @@
         "id": "458a0293-95ad-482a-ad09-9f78716ed886",
         "label_en": "Standard",
         "label_ar": "حجم قياسي",
-        "price": 120,
+        "price": 190,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T11:28:52.004925+00:00"
+        "created_at": "2026-12-24T12:19:27.869Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T11:28:48.570838+00:00",
-    "updated_at": "2026-10-12T11:28:48.570838+00:00"
+    "updated_at": "2026-12-24T12:19:27.869Z",
+    "image_url": "/images/products/storage-1798114754217-7mwt5g.png"
   },
   {
     "id": "06c148ed-c094-4c7e-ac3f-1bc0bfb8eb31",
@@ -2579,15 +2583,16 @@
         "id": "01ec99fe-922e-45bb-a888-2ab9d349efac",
         "label_en": "Standard",
         "label_ar": "حجم قياسي",
-        "price": 120,
+        "price": 160,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T11:30:13.777472+00:00"
+        "created_at": "2026-12-24T12:12:27.504Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T11:30:12.253761+00:00",
-    "updated_at": "2026-10-12T11:30:12.253761+00:00"
+    "updated_at": "2026-12-24T12:12:27.504Z",
+    "image_url": "/images/products/storage-1791804605994-5chy93.jpeg"
   },
   {
     "id": "888a7634-1003-46b8-8293-40ae992d109e",
@@ -2677,7 +2682,7 @@
     "name_ar": "وافل بالشوكولاتة البيضاء",
     "description_en": "A golden waffle topped with smooth, creamy white chocolate sauce for a sweet and delightful dessert.",
     "description_ar": "وافل ذهبي مغطى بصوص الشوكولاتة البيضاء الكريمي، لتحلية غنية ولذيذة.",
-    "image": "/images/products/storage-1791805187265-8ldukh.jpeg",
+    "image": "/images/products/storage-1798114552204-li9x83.png",
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791805187265-8ldukh.jpeg",
     "display_order": 93,
     "is_visible": true,
@@ -2690,12 +2695,13 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T11:39:55.172315+00:00"
+        "created_at": "2026-12-24T12:15:53.531Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T11:39:54.869862+00:00",
-    "updated_at": "2026-10-12T11:39:54.869862+00:00"
+    "updated_at": "2026-12-24T12:15:53.531Z",
+    "image_url": "/images/products/storage-1798114552204-li9x83.png"
   },
   {
     "id": "f34d2811-9cfe-48fb-bad5-202449c6a961",
@@ -3476,5 +3482,33 @@
     "extra_ids": [],
     "created_at": "2026-12-24T11:50:57.103Z",
     "updated_at": "2026-12-24T11:50:57.103Z"
+  },
+  {
+    "id": "4460b7c4-3b69-420f-b36d-7c921f2e7c89",
+    "category_id": "bb56fd46-9d48-4387-a31c-16e5504d2630",
+    "name_en": "Waffle Kinder",
+    "name_ar": "وافل كيندر",
+    "description_en": "A freshly baked golden Belgian waffle, topped with rich Kinder chocolate pieces, smooth milk chocolate sauce",
+    "description_ar": "وافل بلجيكي طازج ومقرمش، مغطى بقطع شوكولاتة كيندر اللذيذة، وصوص شوكولاتة الحليب الغني",
+    "image": "/images/products/storage-1798114308445-5rtqjy.png",
+    "image_url": "/images/products/storage-1798114308445-5rtqjy.png",
+    "image_url_original": null,
+    "display_order": 122,
+    "is_visible": true,
+    "is_featured": true,
+    "sizes": [
+      {
+        "id": "1bf8f8fa-e3b8-410d-9eab-ac8f2066468b",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 170,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T12:12:14.417Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T12:12:14.417Z",
+    "updated_at": "2026-12-24T12:12:14.417Z"
   }
 ]

@@ -93,20 +93,20 @@
     "id": "0f680c9b-2215-4f6c-a02f-1bb4a825c6b7",
     "name_en": "Oat Milk",
     "name_ar": "لبن الشوفان",
-    "price": 35,
+    "price": 45,
     "is_available": true,
     "display_order": 10,
     "created_at": "2026-10-12T11:49:43.895163+00:00",
-    "updated_at": "2026-10-12T11:49:43.895163+00:00"
+    "updated_at": "2026-12-24T12:13:59.529Z"
   },
   {
     "id": "9f03c231-e953-4542-ad00-80d202a9f739",
-    "name_en": "Lactose-Free Milk",
+    "name_en": "Fat-Free Milk",
     "name_ar": "لبن خالي من اللاكتوز",
-    "price": 35,
+    "price": 25,
     "is_available": true,
     "display_order": 11,
     "created_at": "2026-10-12T11:51:04.216746+00:00",
-    "updated_at": "2026-10-12T11:51:04.216746+00:00"
+    "updated_at": "2026-12-24T12:13:47.007Z"
   }
 ]
