@@ -3028,33 +3028,6 @@
     "updated_at": "2026-10-12T12:41:06.520471+00:00"
   },
   {
-    "id": "7ec21d6d-fe9f-4918-8ba0-e5aa9e146c67",
-    "category_id": "ebd2fb23-b5ef-41f8-90b6-0f1d10bced84",
-    "name_en": "Cookies Pistachio",
-    "name_ar": "كوكيز بالفستق",
-    "description_en": "Delicious pistachio cookies with a rich nutty flavor and a delightful texture, perfect for a sweet treat.",
-    "description_ar": "كوكيز بالفستق بطعم غني ومذاق مكسرات مميز، لتحلية لذيذة في أي وقت.",
-    "image": "/images/products/storage-1791809034784-5y6q0r.png",
-    "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791809034784-5y6q0r.png",
-    "display_order": 106,
-    "is_visible": true,
-    "is_featured": false,
-    "sizes": [
-      {
-        "id": "27cc2e83-de84-4c87-b2ea-6cb7c3d82276",
-        "label_en": "Standard",
-        "label_ar": "حجم قياسي",
-        "price": 80,
-        "display_order": 1,
-        "is_available": true,
-        "created_at": "2026-10-12T12:44:12.768868+00:00"
-      }
-    ],
-    "extra_ids": [],
-    "created_at": "2026-10-12T12:44:12.428401+00:00",
-    "updated_at": "2026-10-12T12:44:12.428401+00:00"
-  },
-  {
     "id": "0c7a9470-5ef5-4820-8a60-d784330917d0",
     "category_id": "ebd2fb23-b5ef-41f8-90b6-0f1d10bced84",
     "name_en": "Dark Chocolate Cookies with Ice Cream",
@@ -3260,15 +3233,16 @@
         "id": "119fa9d9-ed6c-4a9d-8b31-7316a11efc7b",
         "label_en": "Standard",
         "label_ar": "حجم قياسي",
-        "price": 110,
+        "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T14:04:16.315726+00:00"
+        "created_at": "2026-12-24T12:50:58.529Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T14:04:15.979912+00:00",
-    "updated_at": "2026-10-12T14:04:15.979912+00:00"
+    "updated_at": "2026-12-24T12:50:58.529Z",
+    "image_url": "/images/products/storage-1791813851963-5041tb.jpeg"
   },
   {
     "id": "723b5be5-89d2-4b42-93b8-c7723cb0803e",
