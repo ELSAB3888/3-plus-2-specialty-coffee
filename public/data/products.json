@@ -3326,5 +3326,117 @@
     "extra_ids": [],
     "created_at": "2026-12-24T10:54:24.332Z",
     "updated_at": "2026-12-24T10:54:24.332Z"
+  },
+  {
+    "id": "7b6e8b24-1671-45ce-b7da-b20255bd97a7",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Caramel Matcha",
+    "name_ar": "كراميل ماتشا",
+    "description_en": "Creamy hot matcha blended with steamed milk and rich caramel syrup, topped with smooth milk foam and a sweet caramel drizzle.",
+    "description_ar": "ماتشا ساخنة ممزوجة بالحليب المبخر وشراب الكراميل الغني، ومغطاة برغوة الحليب الناعمة وخطوط من الكراميل اللذيذ.",
+    "image": "/images/products/storage-1798111010344-cmgfqo.png",
+    "image_url": "/images/products/storage-1798111010344-cmgfqo.png",
+    "image_url_original": null,
+    "display_order": 117,
+    "is_visible": true,
+    "is_featured": true,
+    "sizes": [
+      {
+        "id": "409d6732-2fe7-4f89-94bc-b781c84e0e65",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:21:25.696Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:16:54.917Z",
+    "updated_at": "2026-12-24T11:21:25.696Z"
+  },
+  {
+    "id": "75554146-cf96-40e4-92cd-f814a4849ac4",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Hazelnut Matcha",
+    "name_ar": "ماتشا بالبندق",
+    "description_en": "Creamy hot matcha blended with steamed milk and rich hazelnut flavor, topped with smooth milk foam and roasted hazelnut pieces.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر ونكهة البندق الغنية، ومغطاة برغوة الحليب الناعمة وقطع البندق المحمص.",
+    "image": "/images/products/storage-1798111265829-4c0y24.png",
+    "image_url": "/images/products/storage-1798111265829-4c0y24.png",
+    "image_url_original": null,
+    "display_order": 118,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "47eca72d-00f0-4790-b8db-a6363a32eec8",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:21:13.614Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:21:13.614Z",
+    "updated_at": "2026-12-24T11:21:13.614Z"
+  },
+  {
+    "id": "34f09a02-37e0-4b0c-b70a-9faaac9b9fc4",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Strawberry Matcha",
+    "name_ar": "ماتشا بالفراولة",
+    "description_en": "Creamy hot matcha blended with steamed milk and sweet strawberry flavor, topped with smooth milk foam and a touch of strawberry sauce.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر ونكهة الفراولة الحلوة، ومغطاة برغوة الحليب الناعمة ولمسة من صوص الفراولة.",
+    "image": "/images/products/storage-1798111388551-uixc96.png",
+    "image_url": "/images/products/storage-1798111388551-uixc96.png",
+    "image_url_original": null,
+    "display_order": 119,
+    "is_visible": true,
+    "is_featured": true,
+    "sizes": [
+      {
+        "id": "f5ca67bd-aad3-48f2-a811-c914eeb85944",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:23:27.652Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:23:11.228Z",
+    "updated_at": "2026-12-24T11:23:27.652Z"
+  },
+  {
+    "id": "af4dea2f-076c-4252-a145-553b45b7597b",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Vanilla Matcha",
+    "name_ar": "ماتشا بالفانيليا",
+    "description_en": "Creamy hot matcha blended with steamed milk and smooth vanilla syrup, topped with a soft layer of milk foam.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر وشراب الفانيليا الناعم، ومغطاة بطبقة خفيفة من رغوة الحليب.",
+    "image": "/images/products/storage-1798112126906-gyad83.png",
+    "image_url": "/images/products/storage-1798112126906-gyad83.png",
+    "image_url_original": null,
+    "display_order": 120,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "6c1fd518-f065-447a-b654-b7710a057c04",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:35:49.429Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:35:29.717Z",
+    "updated_at": "2026-12-24T11:35:49.429Z"
   }
 ]
