@@ -22,6 +22,7 @@ import type {
   AdminApiResponse,
 } from '@/types';
 import { isLocalAdminEnvironment } from '@/hooks/useAuth';
+import { clearDataCache } from '@/lib/dataService';
 
 // In local browser environment, prefer relative /api (handled by Vite proxy on 5173 or directly on 3001)
 const BASE_URL =
@@ -74,6 +75,12 @@ async function request<T>(endpoint: string, options: RequestInit = {}): Promise<
   if (!response.ok || !json.success) {
     const errorMsg = json.error || `HTTP ${response.status}: ${response.statusText}`;
     throw new Error(errorMsg);
+  }
+
+  // Ensure any subsequent reads see the latest local files after mutations
+  const method = (options.method || 'GET').toUpperCase();
+  if (method !== 'GET' && endpoint !== '/git/commit-and-push') {
+    clearDataCache();
   }
 
   return json.data as T;

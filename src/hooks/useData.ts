@@ -5,6 +5,7 @@ import {
   getExtras,
   getMenuData,
 } from '@/lib/dataService';
+import { isLocalAdminEnvironment } from '@/hooks/useAuth';
 import type {
   Category,
   Product,
@@ -20,11 +21,11 @@ export function useCategories(visibleOnly = false) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchCategories = useCallback(async () => {
+  const fetchCategories = useCallback(async (forceRefresh = isLocalAdminEnvironment()) => {
     setLoading(true);
     setError(null);
     try {
-      let data = await getCategories();
+      let data = await getCategories(forceRefresh);
       data = [...data].sort((a, b) => a.display_order - b.display_order);
       if (visibleOnly) data = data.filter((c) => c.is_visible);
       setCategories(data);
@@ -39,7 +40,7 @@ export function useCategories(visibleOnly = false) {
     void fetchCategories();
   }, [fetchCategories]);
 
-  return { categories, loading, error, refetch: fetchCategories };
+  return { categories, loading, error, refetch: () => fetchCategories(true) };
 }
 
 /* ─── Products ─── */
@@ -49,11 +50,11 @@ export function useProducts(categoryId?: string, visibleOnly = false) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchProducts = useCallback(async () => {
+  const fetchProducts = useCallback(async (forceRefresh = isLocalAdminEnvironment()) => {
     setLoading(true);
     setError(null);
     try {
-      let data = await getProducts();
+      let data = await getProducts(forceRefresh);
       if (categoryId) data = data.filter((p) => p.category_id === categoryId);
       if (visibleOnly) data = data.filter((p) => p.is_visible);
       data = [...data]
@@ -74,7 +75,7 @@ export function useProducts(categoryId?: string, visibleOnly = false) {
     void fetchProducts();
   }, [fetchProducts]);
 
-  return { products, loading, error, refetch: fetchProducts };
+  return { products, loading, error, refetch: () => fetchProducts(true) };
 }
 
 /* ─── Menu Data (categories with products, customer view) ─── */
@@ -84,11 +85,11 @@ export function useMenuData() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchMenu = useCallback(async () => {
+  const fetchMenu = useCallback(async (forceRefresh = isLocalAdminEnvironment()) => {
     setLoading(true);
     setError(null);
     try {
-      const data = await getMenuData();
+      const data = await getMenuData(forceRefresh);
       setMenuData(data);
     } catch (err: any) {
       setError(err?.message ?? 'Failed to fetch menu');
@@ -101,7 +102,7 @@ export function useMenuData() {
     void fetchMenu();
   }, [fetchMenu]);
 
-  return { menuData, loading, error, refetch: fetchMenu };
+  return { menuData, loading, error, refetch: () => fetchMenu(true) };
 }
 
 /* ─── Extras ─── */
@@ -111,11 +112,11 @@ export function useExtras(availableOnly = false) {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
 
-  const fetchExtras = useCallback(async () => {
+  const fetchExtras = useCallback(async (forceRefresh = isLocalAdminEnvironment()) => {
     setLoading(true);
     setError(null);
     try {
-      let data = await getExtras();
+      let data = await getExtras(forceRefresh);
       if (availableOnly) data = data.filter((e) => e.is_available);
       data = [...data].sort((a, b) => a.display_order - b.display_order);
       setExtras(data);
@@ -130,7 +131,7 @@ export function useExtras(availableOnly = false) {
     void fetchExtras();
   }, [fetchExtras]);
 
-  return { extras, loading, error, refetch: fetchExtras };
+  return { extras, loading, error, refetch: () => fetchExtras(true) };
 }
 
 /* ─── Featured Products ─── */
@@ -142,7 +143,7 @@ export function useFeaturedProducts() {
   useEffect(() => {
     const fetch = async () => {
       try {
-        const data = await getProducts();
+        const data = await getProducts(isLocalAdminEnvironment());
         const featured = data
           .filter((p) => p.is_visible && p.is_featured)
           .sort((a, b) => a.display_order - b.display_order)
@@ -175,13 +176,13 @@ export function useDashboardStats() {
   });
   const [loading, setLoading] = useState(true);
 
-  const fetchStats = useCallback(async () => {
+  const fetchStats = useCallback(async (forceRefresh = isLocalAdminEnvironment()) => {
     setLoading(true);
     try {
       const [cats, prods, exts] = await Promise.all([
-        getCategories(),
-        getProducts(),
-        getExtras(),
+        getCategories(forceRefresh),
+        getProducts(forceRefresh),
+        getExtras(forceRefresh),
       ]);
       setStats({
         totalCategories: cats.length,
@@ -200,5 +201,5 @@ export function useDashboardStats() {
     void fetchStats();
   }, [fetchStats]);
 
-  return { stats, loading, refetch: fetchStats };
+  return { stats, loading, refetch: () => fetchStats(true) };
 }

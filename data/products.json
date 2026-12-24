@@ -10,7 +10,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791642758149-25vtmo.png",
     "display_order": 1,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "afc81d31-c564-4a85-ad89-8d4770b80736",
@@ -19,12 +19,13 @@
         "price": 80,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T14:32:47.154663+00:00"
+        "created_at": "2026-11-13T16:07:27.152Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-11-13T16:07:27.152Z",
+    "image_url": "/images/products/storage-1791642758149-25vtmo.png"
   },
   {
     "id": "20202020-2020-2020-2020-202020202020",
@@ -118,7 +119,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791642971206-3f81zc.jpeg",
     "display_order": 2,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "eddcff12-efab-4e2a-bf58-af5142fbd074",
@@ -127,7 +128,7 @@
         "price": 90,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T14:37:16.090979+00:00"
+        "created_at": "2026-11-13T17:02:49.418Z"
       },
       {
         "id": "78fb83c4-4124-4b2f-b30d-1d2fdf1882d0",
@@ -136,12 +137,13 @@
         "price": 110,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T14:37:16.090979+00:00"
+        "created_at": "2026-11-13T17:02:49.418Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-11-13T17:02:49.418Z",
+    "image_url": "/images/products/storage-1791642971206-3f81zc.jpeg"
   },
   {
     "id": "cccccccc-cccc-cccc-cccc-cccccccccccc",
@@ -388,7 +390,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791644937255-ylx78g.jpeg",
     "display_order": 15,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "17a65ae0-40af-4928-9e99-1502aa266f32",
@@ -397,7 +399,7 @@
         "price": 100,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:09:25.818111+00:00"
+        "created_at": "2026-11-13T16:49:06.734Z"
       },
       {
         "id": "923c46e5-f08a-42b6-9775-e2366bdbbce5",
@@ -406,12 +408,13 @@
         "price": 130,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T15:09:25.818111+00:00"
+        "created_at": "2026-11-13T16:49:06.734Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:09:00.549235+00:00",
-    "updated_at": "2026-10-10T15:09:00.549235+00:00"
+    "updated_at": "2026-11-13T16:49:06.734Z",
+    "image_url": "/images/products/storage-1791644937255-ylx78g.jpeg"
   },
   {
     "id": "42491919-e5f0-4da7-9315-88fb42d87cd8",
@@ -523,7 +526,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791645559336-geruvg.jpeg",
     "display_order": 18,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "c8fa1224-7c89-461e-a95a-f1543e7fe2e8",
@@ -532,7 +535,7 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:19:24.473294+00:00"
+        "created_at": "2026-11-13T16:06:50.544Z"
       },
       {
         "id": "ac44cf4d-b1f4-4fdd-aeeb-9288ab5503f2",
@@ -541,12 +544,13 @@
         "price": 140,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T15:19:24.473294+00:00"
+        "created_at": "2026-11-13T16:06:50.544Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:19:24.017677+00:00",
-    "updated_at": "2026-10-10T15:19:24.017677+00:00"
+    "updated_at": "2026-11-13T16:06:50.544Z",
+    "image_url": "/images/products/storage-1791645559336-geruvg.jpeg"
   },
   {
     "id": "992fdc8b-d37a-4a2a-bbad-6e5f677ba27b",
@@ -973,7 +977,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647545969-gdsgla.jpeg",
     "display_order": 33,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "e78f9d86-2538-4dbc-b6e6-f20f177aba1b",
@@ -982,12 +986,13 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:52:39.949811+00:00"
+        "created_at": "2026-11-13T16:48:55.094Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:52:39.523858+00:00",
-    "updated_at": "2026-10-10T15:52:39.523858+00:00"
+    "updated_at": "2026-11-13T16:48:55.094Z",
+    "image_url": "/images/products/storage-1791647545969-gdsgla.jpeg"
   },
   {
     "id": "55b01a71-76e0-4066-b4a2-0fe70761d1a2",
@@ -1702,7 +1707,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791649658004-q4rjie.jpeg",
     "display_order": 59,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "197c17c3-aa4e-40e9-b2f2-6db295bade50",
@@ -1711,12 +1716,13 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:27:46.496569+00:00"
+        "created_at": "2026-11-13T17:00:24.186Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:27:46.128768+00:00",
-    "updated_at": "2026-10-10T16:27:46.128768+00:00"
+    "updated_at": "2026-11-13T17:00:24.186Z",
+    "image_url": "/images/products/storage-1791649658004-q4rjie.jpeg"
   },
   {
     "id": "939df3c8-4ed2-44c2-8685-2612e56625d0",
@@ -3283,5 +3289,154 @@
     "extra_ids": [],
     "created_at": "2026-10-12T14:37:34.40568+00:00",
     "updated_at": "2026-10-12T14:37:34.40568+00:00"
+  },
+  {
+    "id": "6af1dea3-24c5-4d96-9887-b7026799ece7",
+    "category_id": "11111111-1111-1111-1111-111111111111",
+    "name_en": "Caramel Latte",
+    "name_ar": "كراميل لاتيه",
+    "description_en": "Espresso with steamed milk and rich caramel flavor, topped with a smooth layer of milk foam",
+    "description_ar": "إسبريسو مع الحليب المبخر ونكهة الكراميل الغنية، مغطى بطبقة ناعمة من رغوة الحليب",
+    "image": "/images/products/storage-1798109646348-kytyv9.png",
+    "image_url": "/images/products/storage-1798109646348-kytyv9.png",
+    "image_url_original": null,
+    "display_order": 116,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "5185d3e2-df55-40d1-8a0f-1f687a6894ba",
+        "label_en": "Regular",
+        "label_ar": "وسط",
+        "price": 130,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T10:54:24.332Z"
+      },
+      {
+        "id": "8308d7f4-ebf0-4b6d-968e-2935427f3603",
+        "label_en": "Large",
+        "label_ar": "كبير",
+        "price": 150,
+        "display_order": 2,
+        "is_available": true,
+        "created_at": "2026-12-24T10:54:24.332Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T10:54:24.332Z",
+    "updated_at": "2026-12-24T10:54:24.332Z"
+  },
+  {
+    "id": "7b6e8b24-1671-45ce-b7da-b20255bd97a7",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Caramel Matcha",
+    "name_ar": "كراميل ماتشا",
+    "description_en": "Creamy hot matcha blended with steamed milk and rich caramel syrup, topped with smooth milk foam and a sweet caramel drizzle.",
+    "description_ar": "ماتشا ساخنة ممزوجة بالحليب المبخر وشراب الكراميل الغني، ومغطاة برغوة الحليب الناعمة وخطوط من الكراميل اللذيذ.",
+    "image": "/images/products/storage-1798111010344-cmgfqo.png",
+    "image_url": "/images/products/storage-1798111010344-cmgfqo.png",
+    "image_url_original": null,
+    "display_order": 117,
+    "is_visible": true,
+    "is_featured": true,
+    "sizes": [
+      {
+        "id": "409d6732-2fe7-4f89-94bc-b781c84e0e65",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:21:25.696Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:16:54.917Z",
+    "updated_at": "2026-12-24T11:21:25.696Z"
+  },
+  {
+    "id": "75554146-cf96-40e4-92cd-f814a4849ac4",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Hazelnut Matcha",
+    "name_ar": "ماتشا بالبندق",
+    "description_en": "Creamy hot matcha blended with steamed milk and rich hazelnut flavor, topped with smooth milk foam and roasted hazelnut pieces.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر ونكهة البندق الغنية، ومغطاة برغوة الحليب الناعمة وقطع البندق المحمص.",
+    "image": "/images/products/storage-1798111265829-4c0y24.png",
+    "image_url": "/images/products/storage-1798111265829-4c0y24.png",
+    "image_url_original": null,
+    "display_order": 118,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "47eca72d-00f0-4790-b8db-a6363a32eec8",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:21:13.614Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:21:13.614Z",
+    "updated_at": "2026-12-24T11:21:13.614Z"
+  },
+  {
+    "id": "34f09a02-37e0-4b0c-b70a-9faaac9b9fc4",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Strawberry Matcha",
+    "name_ar": "ماتشا بالفراولة",
+    "description_en": "Creamy hot matcha blended with steamed milk and sweet strawberry flavor, topped with smooth milk foam and a touch of strawberry sauce.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر ونكهة الفراولة الحلوة، ومغطاة برغوة الحليب الناعمة ولمسة من صوص الفراولة.",
+    "image": "/images/products/storage-1798111388551-uixc96.png",
+    "image_url": "/images/products/storage-1798111388551-uixc96.png",
+    "image_url_original": null,
+    "display_order": 119,
+    "is_visible": true,
+    "is_featured": true,
+    "sizes": [
+      {
+        "id": "f5ca67bd-aad3-48f2-a811-c914eeb85944",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:23:27.652Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:23:11.228Z",
+    "updated_at": "2026-12-24T11:23:27.652Z"
+  },
+  {
+    "id": "af4dea2f-076c-4252-a145-553b45b7597b",
+    "category_id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Vanilla Matcha",
+    "name_ar": "ماتشا بالفانيليا",
+    "description_en": "Creamy hot matcha blended with steamed milk and smooth vanilla syrup, topped with a soft layer of milk foam.",
+    "description_ar": "ماتشا ساخنة كريمية ممزوجة بالحليب المبخر وشراب الفانيليا الناعم، ومغطاة بطبقة خفيفة من رغوة الحليب.",
+    "image": "/images/products/storage-1798112126906-gyad83.png",
+    "image_url": "/images/products/storage-1798112126906-gyad83.png",
+    "image_url_original": null,
+    "display_order": 120,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "6c1fd518-f065-447a-b654-b7710a057c04",
+        "label_en": "Standard",
+        "label_ar": "حجم قياسي",
+        "price": 140,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T11:35:49.429Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T11:35:29.717Z",
+    "updated_at": "2026-12-24T11:35:49.429Z"
   }
 ]

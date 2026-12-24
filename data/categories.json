@@ -29,8 +29,8 @@
   },
   {
     "id": "33333333-3333-3333-3333-333333333333",
-    "name_en": "Matcha",
-    "name_ar": "ماتشا",
+    "name_en": "ICED Matcha",
+    "name_ar": "ايس ماتشا",
     "slug": "matcha",
     "description_en": "Premium Japanese matcha with a smooth texture and rich, earthy flavor, served your way.",
     "description_ar": "ماتشا يابانية فاخرة بقوام ناعم ونكهة عشبية غنية، تُقدَّم بالطريقة اللي تحبها.",
@@ -39,7 +39,7 @@
     "display_order": 3,
     "is_visible": true,
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-12-24T10:27:35.778Z"
   },
   {
     "id": "44444444-4444-4444-4444-444444444444",
@@ -50,10 +50,10 @@
     "description_ar": "قهوة مختصة محضّرة يدويًا بتقنية V60، تبرز الروائح المميزة والنكهات الواضحة لحبوب القهوة المختارة بعناية.",
     "image": null,
     "image_url_original": null,
-    "display_order": 4,
+    "display_order": 5,
     "is_visible": true,
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-12-24T11:36:59.919Z"
   },
   {
     "id": "8931c5eb-3764-4c0f-b916-3909e523458d",
@@ -64,10 +64,10 @@
     "description_ar": "مجموعة من المشروبات الساخنة المحضّرة طازجة بمكونات عالية الجودة، لتناسب كل الأذواق.",
     "image": null,
     "image_url_original": null,
-    "display_order": 5,
+    "display_order": 6,
     "is_visible": true,
     "created_at": "2026-10-10T14:01:04.576862+00:00",
-    "updated_at": "2026-10-10T14:01:04.576862+00:00"
+    "updated_at": "2026-12-24T11:37:09.201Z"
   },
   {
     "id": "be046773-c910-474c-a7ba-cfb6203a88b1",
@@ -78,10 +78,10 @@
     "description_ar": "ميلك شيك غني وكريمي، ممزوج بعناية ليمنحك مذاقًا لذيذًا وانتعاشًا في كل رشفة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 6,
+    "display_order": 7,
     "is_visible": true,
     "created_at": "2026-10-10T14:02:04.645656+00:00",
-    "updated_at": "2026-10-10T14:02:04.645656+00:00"
+    "updated_at": "2026-12-24T11:37:37.671Z"
   },
   {
     "id": "2dde8f03-fa24-4194-bd18-04288f5f6268",
@@ -92,10 +92,10 @@
     "description_ar": "تشكيلة من أنواع الشاي المحضّر طازجًا، من النكهات الكلاسيكية المحبوبة إلى الأعشاب المنعشة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 7,
+    "display_order": 8,
     "is_visible": true,
     "created_at": "2026-10-10T14:03:14.495408+00:00",
-    "updated_at": "2026-10-10T14:03:14.495408+00:00"
+    "updated_at": "2026-12-24T11:37:43.767Z"
   },
   {
     "id": "13929520-01ab-4030-89b5-7db926e80519",
@@ -106,10 +106,10 @@
     "description_ar": "مشروبات مثلجة ممزوجة بقوام كريمي ونكهات غنية، مثالية لانتعاش لذيذ في أي وقت.",
     "image": null,
     "image_url_original": null,
-    "display_order": 8,
+    "display_order": 9,
     "is_visible": true,
     "created_at": "2026-10-10T14:04:09.757971+00:00",
-    "updated_at": "2026-10-10T14:04:09.757971+00:00"
+    "updated_at": "2026-12-24T11:37:49.133Z"
   },
   {
     "id": "faf63be2-359d-476f-8e47-cce99aa39c77",
@@ -120,10 +120,10 @@
     "description_ar": "مشروبات مثلجة ممزوجة بقوام ناعم ونكهات قهوة غنية ولمسة كريمية، لانتعاش لذيذ في كل رشفة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 9,
+    "display_order": 10,
     "is_visible": true,
     "created_at": "2026-10-10T14:05:08.459174+00:00",
-    "updated_at": "2026-10-10T14:05:08.459174+00:00"
+    "updated_at": "2026-12-24T11:37:55.809Z"
   },
   {
     "id": "4eb384fb-ada7-4859-97ef-8ac1df045dff",
@@ -134,10 +134,10 @@
     "description_ar": "عصائر فواكه طازجة محضّرة بعناية، مليانة طعم طبيعي وانتعاش في كل رشفة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 10,
+    "display_order": 11,
     "is_visible": true,
     "created_at": "2026-10-10T14:06:15.436101+00:00",
-    "updated_at": "2026-10-10T14:06:15.436101+00:00"
+    "updated_at": "2026-12-24T11:38:07.846Z"
   },
   {
     "id": "5ac8d862-69d8-493b-a23d-c31ea9cbcedd",
@@ -148,10 +148,10 @@
     "description_ar": "سموذي غني وكريمي من الفواكه الطازجة، ممزوج بقوام ناعم ونكهات لذيذة لانتعاش مميز.",
     "image": null,
     "image_url_original": null,
-    "display_order": 11,
+    "display_order": 12,
     "is_visible": true,
     "created_at": "2026-10-10T14:07:04.963996+00:00",
-    "updated_at": "2026-10-10T14:07:04.963996+00:00"
+    "updated_at": "2026-12-24T11:38:15.097Z"
   },
   {
     "id": "a4725bd6-ad17-4e94-9533-39dada62c35d",
@@ -162,10 +162,10 @@
     "description_ar": "مشروبات صودا فوّارة ومنعشة، وكوكتيلات فواكه بنكهات مميزة، مثالية لانتعاشك في أي وقت.",
     "image": null,
     "image_url_original": null,
-    "display_order": 12,
+    "display_order": 13,
     "is_visible": true,
     "created_at": "2026-10-10T14:08:06.929233+00:00",
-    "updated_at": "2026-10-10T14:08:06.929233+00:00"
+    "updated_at": "2026-12-24T11:38:24.263Z"
   },
   {
     "id": "bb56fd46-9d48-4387-a31c-16e5504d2630",
@@ -176,10 +176,10 @@
     "description_ar": "تشكيلة لذيذة من الوافل مع الشوكولاتة والكراميل والإضافات الحلوة المتنوعة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 13,
+    "display_order": 14,
     "is_visible": true,
     "created_at": "2026-10-12T11:23:39.776302+00:00",
-    "updated_at": "2026-10-12T11:23:39.776302+00:00"
+    "updated_at": "2026-12-24T11:38:42.400Z"
   },
   {
     "id": "12391287-0629-4de8-9898-9b03ff3107a6",
@@ -190,10 +190,10 @@
     "description_ar": "تشكيلة فطار لذيذة تشمل الساندوتشات المحضرة طازجًا وأطباق البيض.",
     "image": null,
     "image_url_original": null,
-    "display_order": 14,
+    "display_order": 15,
     "is_visible": true,
     "created_at": "2026-10-12T11:53:14.327096+00:00",
-    "updated_at": "2026-10-12T11:53:14.327096+00:00"
+    "updated_at": "2026-12-24T11:38:35.821Z"
   },
   {
     "id": "ebd2fb23-b5ef-41f8-90b6-0f1d10bced84",
@@ -204,9 +204,22 @@
     "description_ar": "تشكيلة من المخبوزات والحلويات اللذيذة.",
     "image": null,
     "image_url_original": null,
-    "display_order": 15,
+    "display_order": 16,
     "is_visible": true,
     "created_at": "2026-10-12T12:30:23.595371+00:00",
-    "updated_at": "2026-10-12T12:30:23.595371+00:00"
+    "updated_at": "2026-12-24T11:38:49.333Z"
+  },
+  {
+    "id": "95df4027-4229-4b6f-b147-88abe948dbbb",
+    "name_en": "Hot Matcha",
+    "name_ar": "متشا ساخنه",
+    "slug": "hot-matcha",
+    "description_en": "",
+    "description_ar": "",
+    "image": null,
+    "display_order": 4,
+    "is_visible": true,
+    "created_at": "2026-12-24T10:50:44.274Z",
+    "updated_at": "2026-12-24T11:03:32.050Z"
   }
 ]

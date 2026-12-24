@@ -48,8 +48,27 @@ app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 
 // ── Static files (built admin dashboard) ─────────────────────────────────────
+const projectRoot = path.resolve(__dirname, '../..');
+const publicDataDir = path.join(projectRoot, 'public', 'data');
+const publicImagesDir = path.join(projectRoot, 'public', 'images');
 const distDir = path.resolve(__dirname, '../../dist');
 const indexHtml = path.join(distDir, 'index.html');
+
+// Always serve live menu JSON data & uploaded images directly from public/ (never stale dist/)
+const noCacheStatic = {
+  etag: false,
+  lastModified: false,
+  maxAge: 0,
+  setHeaders: (res) => {
+    res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate, proxy-revalidate');
+    res.setHeader('Pragma', 'no-cache');
+    res.setHeader('Expires', '0');
+  },
+};
+app.use('/data', express.static(publicDataDir, noCacheStatic));
+app.use('/3-plus-2-specialty-coffee/data', express.static(publicDataDir, noCacheStatic));
+app.use('/images', express.static(publicImagesDir));
+app.use('/3-plus-2-specialty-coffee/images', express.static(publicImagesDir));
 
 // Serve static assets from dist for both root and /3-plus-2-specialty-coffee subpath
 app.use(express.static(distDir));

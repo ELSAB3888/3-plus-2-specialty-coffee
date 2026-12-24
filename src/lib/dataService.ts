@@ -13,29 +13,37 @@ let _categories: Category[] | null = null;
 let _products: Product[] | null = null;
 let _extras: Extra[] | null = null;
 
-async function fetchJSON<T>(path: string): Promise<T> {
-  const res = await fetch(path);
+export function clearDataCache(): void {
+  _categories = null;
+  _products = null;
+  _extras = null;
+}
+
+async function fetchJSON<T>(path: string, noStore = false): Promise<T> {
+  const res = await fetch(path, {
+    cache: noStore ? 'no-store' : 'no-cache',
+  });
   if (!res.ok) throw new Error(`Failed to fetch ${path}: ${res.status} ${res.statusText}`);
   return res.json() as Promise<T>;
 }
 
 // ─── Public API ───────────────────────────────────────────────────────────────
 
-export async function getCategories(): Promise<Category[]> {
-  if (_categories) return _categories;
-  _categories = await fetchJSON<Category[]>(`${BASE}data/categories.json`);
+export async function getCategories(forceRefresh = false): Promise<Category[]> {
+  if (!forceRefresh && _categories) return _categories;
+  _categories = await fetchJSON<Category[]>(`${BASE}data/categories.json`, forceRefresh);
   return _categories;
 }
 
-export async function getProducts(): Promise<Product[]> {
-  if (_products) return _products;
-  _products = await fetchJSON<Product[]>(`${BASE}data/products.json`);
+export async function getProducts(forceRefresh = false): Promise<Product[]> {
+  if (!forceRefresh && _products) return _products;
+  _products = await fetchJSON<Product[]>(`${BASE}data/products.json`, forceRefresh);
   return _products;
 }
 
-export async function getExtras(): Promise<Extra[]> {
-  if (_extras) return _extras;
-  _extras = await fetchJSON<Extra[]>(`${BASE}data/extras.json`);
+export async function getExtras(forceRefresh = false): Promise<Extra[]> {
+  if (!forceRefresh && _extras) return _extras;
+  _extras = await fetchJSON<Extra[]>(`${BASE}data/extras.json`, forceRefresh);
   return _extras;
 }
 
@@ -44,8 +52,11 @@ export async function getExtras(): Promise<Extra[]> {
  * display_order. Sizes within each product are also sorted by display_order.
  * Categories with zero visible products are excluded.
  */
-export async function getMenuData(): Promise<CategoryWithProducts[]> {
-  const [categories, products] = await Promise.all([getCategories(), getProducts()]);
+export async function getMenuData(forceRefresh = false): Promise<CategoryWithProducts[]> {
+  const [categories, products] = await Promise.all([
+    getCategories(forceRefresh),
+    getProducts(forceRefresh),
+  ]);
 
   const visibleCategories = categories
     .filter((c) => c.is_visible)

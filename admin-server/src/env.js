@@ -17,3 +17,4 @@ if (fs.existsSync(adminEnvPath)) {
 }
 
 export default process.env;
+
