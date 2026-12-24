@@ -3326,5 +3326,42 @@
     "extra_ids": [],
     "created_at": "2026-12-24T10:44:43.594Z",
     "updated_at": "2026-12-24T10:44:43.594Z"
+  },
+  {
+    "id": "6af1dea3-24c5-4d96-9887-b7026799ece7",
+    "category_id": "11111111-1111-1111-1111-111111111111",
+    "name_en": "Caramel Latte",
+    "name_ar": "كراميل لاتيه",
+    "description_en": "Espresso with steamed milk and rich caramel flavor, topped with a smooth layer of milk foam",
+    "description_ar": "إسبريسو مع الحليب المبخر ونكهة الكراميل الغنية، مغطى بطبقة ناعمة من رغوة الحليب",
+    "image": "/images/products/storage-1798109646348-kytyv9.png",
+    "image_url": "/images/products/storage-1798109646348-kytyv9.png",
+    "image_url_original": null,
+    "display_order": 116,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "5185d3e2-df55-40d1-8a0f-1f687a6894ba",
+        "label_en": "Regular",
+        "label_ar": "وسط",
+        "price": 130,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T10:54:24.332Z"
+      },
+      {
+        "id": "8308d7f4-ebf0-4b6d-968e-2935427f3603",
+        "label_en": "Large",
+        "label_ar": "كبير",
+        "price": 150,
+        "display_order": 2,
+        "is_available": true,
+        "created_at": "2026-12-24T10:54:24.332Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T10:54:24.332Z",
+    "updated_at": "2026-12-24T10:54:24.332Z"
   }
 ]
