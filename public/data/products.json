@@ -3289,5 +3289,42 @@
     "extra_ids": [],
     "created_at": "2026-10-12T14:37:34.40568+00:00",
     "updated_at": "2026-10-12T14:37:34.40568+00:00"
+  },
+  {
+    "id": "141f39fd-b6a5-4103-96b7-e36f319bb68e",
+    "category_id": "11111111-1111-1111-1111-111111111111",
+    "name_en": "HOT Caramel Latte",
+    "name_ar": "كرميل لاتيه ساخن",
+    "description_en": "Espresso with steamed milk and rich caramel flavor, topped with a smooth layer of milk foam",
+    "description_ar": "إسبريسو مع الحليب المبخر ونكهة الكراميل الغنية، مغطى بطبقة ناعمة من رغوة الحليب",
+    "image": "/images/products/storage-1798109076774-omj1m0.png",
+    "image_url": "/images/products/storage-1798109076774-omj1m0.png",
+    "image_url_original": null,
+    "display_order": 116,
+    "is_visible": true,
+    "is_featured": false,
+    "sizes": [
+      {
+        "id": "6c9384f4-bd4c-409b-8322-a5ca34c50435",
+        "label_en": "Regular",
+        "label_ar": "وسط",
+        "price": 130,
+        "display_order": 1,
+        "is_available": true,
+        "created_at": "2026-12-24T10:44:43.594Z"
+      },
+      {
+        "id": "85909cd3-9dc5-4924-96fc-d7dc38b42915",
+        "label_en": "Large",
+        "label_ar": "كبير",
+        "price": 150,
+        "display_order": 2,
+        "is_available": true,
+        "created_at": "2026-12-24T10:44:43.594Z"
+      }
+    ],
+    "extra_ids": [],
+    "created_at": "2026-12-24T10:44:43.594Z",
+    "updated_at": "2026-12-24T10:44:43.594Z"
   }
 ]
