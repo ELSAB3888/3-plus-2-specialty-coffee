@@ -29,8 +29,8 @@
   },
   {
     "id": "33333333-3333-3333-3333-333333333333",
-    "name_en": "Matcha",
-    "name_ar": "ماتشا",
+    "name_en": "ICED Matcha",
+    "name_ar": "ايس ماتشا",
     "slug": "matcha",
     "description_en": "Premium Japanese matcha with a smooth texture and rich, earthy flavor, served your way.",
     "description_ar": "ماتشا يابانية فاخرة بقوام ناعم ونكهة عشبية غنية، تُقدَّم بالطريقة اللي تحبها.",
@@ -39,7 +39,7 @@
     "display_order": 3,
     "is_visible": true,
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-12-24T10:27:35.778Z"
   },
   {
     "id": "44444444-4444-4444-4444-444444444444",
