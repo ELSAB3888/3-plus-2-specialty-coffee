@@ -93,7 +93,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791646296097-oimxsy.jpeg",
     "display_order": 2,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "6497cfe6-d5c4-42e2-bc77-aaff093b96a8",
@@ -102,12 +102,13 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:31:52.10175+00:00"
+        "created_at": "2026-12-24T13:02:13.048Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T11:43:20.662587+00:00",
-    "updated_at": "2026-10-10T11:43:20.662587+00:00"
+    "updated_at": "2026-12-24T13:02:13.048Z",
+    "image_url": "/images/products/storage-1791646296097-oimxsy.jpeg"
   },
   {
     "id": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
@@ -564,7 +565,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791645666847-b2swnp.jpeg",
     "display_order": 19,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "57c1a053-3a75-455d-9683-25dc60223f5c",
@@ -573,7 +574,7 @@
         "price": 130,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:21:10.007469+00:00"
+        "created_at": "2026-12-24T13:01:48.520Z"
       },
       {
         "id": "a246666d-9d56-480a-b0fb-64b43ea1b3c1",
@@ -582,12 +583,13 @@
         "price": 145,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T15:21:10.007469+00:00"
+        "created_at": "2026-12-24T13:01:48.520Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:21:09.647714+00:00",
-    "updated_at": "2026-10-10T15:21:09.647714+00:00"
+    "updated_at": "2026-12-24T13:01:48.520Z",
+    "image_url": "/images/products/storage-1791645666847-b2swnp.jpeg"
   },
   {
     "id": "37f40be9-e860-47a4-a900-1eb55e22c600",
@@ -979,7 +981,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647545969-gdsgla.jpeg",
     "display_order": 33,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "e78f9d86-2538-4dbc-b6e6-f20f177aba1b",
@@ -988,12 +990,12 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-11-13T16:48:55.094Z"
+        "created_at": "2026-12-24T13:02:51.610Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:52:39.523858+00:00",
-    "updated_at": "2026-11-13T16:48:55.094Z",
+    "updated_at": "2026-12-24T13:02:51.610Z",
     "image_url": "/images/products/storage-1791647545969-gdsgla.jpeg"
   },
   {
@@ -1088,7 +1090,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647828262-bbj8hz.jpeg",
     "display_order": 37,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "9d42cee3-d63b-4e8d-80e6-ad90599d732a",
@@ -1097,12 +1099,13 @@
         "price": 60,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:57:25.607485+00:00"
+        "created_at": "2026-12-24T13:03:07.679Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:57:25.165913+00:00",
-    "updated_at": "2026-10-10T15:57:25.165913+00:00"
+    "updated_at": "2026-12-24T13:03:07.679Z",
+    "image_url": "/images/products/storage-1791647828262-bbj8hz.jpeg"
   },
   {
     "id": "69fd4a63-3f86-4c5a-94f5-5a5ddce5e353",
@@ -1711,7 +1714,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791649658004-q4rjie.jpeg",
     "display_order": 59,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "197c17c3-aa4e-40e9-b2f2-6db295bade50",
@@ -1720,12 +1723,12 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-11-13T17:00:24.186Z"
+        "created_at": "2026-12-24T13:03:36.347Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:27:46.128768+00:00",
-    "updated_at": "2026-11-13T17:00:24.186Z",
+    "updated_at": "2026-12-24T13:03:36.347Z",
     "image_url": "/images/products/storage-1791649658004-q4rjie.jpeg"
   },
   {
@@ -2306,7 +2309,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791651846028-cubhl5.jpeg",
     "display_order": 81,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "e0f6a217-e03f-4b9b-b760-181bf5da4d34",
@@ -2315,7 +2318,7 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T17:04:48.715792+00:00"
+        "created_at": "2026-12-24T13:03:17.587Z"
       },
       {
         "id": "4bb61dcb-5c62-4598-b626-0220449c74d3",
@@ -2324,12 +2327,13 @@
         "price": 170,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T17:04:48.715792+00:00"
+        "created_at": "2026-12-24T13:03:17.587Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T17:04:48.360481+00:00",
-    "updated_at": "2026-10-10T17:04:48.360481+00:00"
+    "updated_at": "2026-12-24T13:03:17.587Z",
+    "image_url": "/images/products/storage-1791651846028-cubhl5.jpeg"
   },
   {
     "id": "b2e87cb3-3371-422c-a662-55ce3d3136e4",
@@ -2714,7 +2718,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791805316175-lnwy0s.png",
     "display_order": 94,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "2ef6b258-dd82-4d1e-a474-a9c2390dd93e",
@@ -2723,12 +2727,13 @@
         "price": 200,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T11:42:17.882845+00:00"
+        "created_at": "2026-12-24T13:03:57.954Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T11:42:17.571333+00:00",
-    "updated_at": "2026-10-12T11:42:17.571333+00:00"
+    "updated_at": "2026-12-24T13:03:57.954Z",
+    "image_url": "/images/products/storage-1791805316175-lnwy0s.png"
   },
   {
     "id": "df7013c4-c730-42ff-8cf0-0d3c6d6e5e70",
@@ -2930,7 +2935,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791808522138-bplpp5.jpeg",
     "display_order": 102,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "e728b745-e350-410a-a3cb-7d3d8834c5cc",
@@ -2939,12 +2944,13 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-12T12:35:31.159811+00:00"
+        "created_at": "2026-12-24T13:04:35.197Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-12T12:35:30.759521+00:00",
-    "updated_at": "2026-10-12T12:35:30.759521+00:00"
+    "updated_at": "2026-12-24T13:04:35.197Z",
+    "image_url": "/images/products/storage-1791808522138-bplpp5.jpeg"
   },
   {
     "id": "11d0bf60-eb83-4191-9af0-58f5bddcd5c3",
@@ -3283,7 +3289,7 @@
     "image_url_original": null,
     "display_order": 116,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "5185d3e2-df55-40d1-8a0f-1f687a6894ba",
@@ -3292,7 +3298,7 @@
         "price": 130,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T10:54:24.332Z"
+        "created_at": "2026-12-24T13:01:38.681Z"
       },
       {
         "id": "8308d7f4-ebf0-4b6d-968e-2935427f3603",
@@ -3301,12 +3307,12 @@
         "price": 150,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-12-24T10:54:24.332Z"
+        "created_at": "2026-12-24T13:01:38.681Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T10:54:24.332Z",
-    "updated_at": "2026-12-24T10:54:24.332Z"
+    "updated_at": "2026-12-24T13:01:38.681Z"
   },
   {
     "id": "7b6e8b24-1671-45ce-b7da-b20255bd97a7",
@@ -3320,7 +3326,7 @@
     "image_url_original": null,
     "display_order": 117,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "409d6732-2fe7-4f89-94bc-b781c84e0e65",
@@ -3329,12 +3335,12 @@
         "price": 140,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T11:21:25.696Z"
+        "created_at": "2026-12-24T13:05:02.150Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T11:16:54.917Z",
-    "updated_at": "2026-12-24T11:21:25.696Z"
+    "updated_at": "2026-12-24T13:05:02.150Z"
   },
   {
     "id": "75554146-cf96-40e4-92cd-f814a4849ac4",
@@ -3432,7 +3438,7 @@
     "image_url_original": null,
     "display_order": 121,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "5f39166e-0ab9-40fb-91a2-ecca2d6c0898",
@@ -3441,7 +3447,7 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T11:50:57.103Z"
+        "created_at": "2026-12-24T13:02:01.872Z"
       },
       {
         "id": "a9561d1d-01e2-4f56-9dd5-7c73f3441730",
@@ -3450,12 +3456,12 @@
         "price": 150,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-12-24T11:50:57.103Z"
+        "created_at": "2026-12-24T13:02:01.872Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T11:50:57.103Z",
-    "updated_at": "2026-12-24T11:50:57.103Z"
+    "updated_at": "2026-12-24T13:02:01.872Z"
   },
   {
     "id": "4460b7c4-3b69-420f-b36d-7c921f2e7c89",
@@ -3609,7 +3615,7 @@
     "image_url_original": null,
     "display_order": 127,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "67ae356b-c617-456f-847d-374f5065b6b4",
@@ -3618,12 +3624,12 @@
         "price": 130,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T12:46:08.067Z"
+        "created_at": "2026-12-24T13:02:44.882Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T12:46:08.067Z",
-    "updated_at": "2026-12-24T12:46:08.067Z"
+    "updated_at": "2026-12-24T13:02:44.882Z"
   },
   {
     "id": "25ae1086-783b-4fc9-ac42-0d1efd5cd5eb",
