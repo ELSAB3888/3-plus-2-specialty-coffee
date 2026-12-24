@@ -602,7 +602,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791645763803-hwqi0j.jpeg",
     "display_order": 20,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "f00d215c-9385-43c4-8ed2-21da6b5caa02",
@@ -611,7 +611,7 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:22:52.848722+00:00"
+        "created_at": "2026-12-24T13:08:04.228Z"
       },
       {
         "id": "63c999b0-d303-4fc8-8c15-e7863f7b3f96",
@@ -620,12 +620,13 @@
         "price": 140,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T15:22:52.848722+00:00"
+        "created_at": "2026-12-24T13:08:04.228Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:22:52.510237+00:00",
-    "updated_at": "2026-10-10T15:22:52.510237+00:00"
+    "updated_at": "2026-12-24T13:08:04.228Z",
+    "image_url": "/images/products/storage-1791645763803-hwqi0j.jpeg"
   },
   {
     "id": "13cf683b-321b-4064-8865-fdf109dc9f0b",
@@ -1253,7 +1254,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791648363445-nui0k8.jpeg",
     "display_order": 42,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "5207b297-33e3-49f5-85d6-cb7b13404fa8",
@@ -1262,12 +1263,13 @@
         "price": 95,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:06:20.92118+00:00"
+        "created_at": "2026-12-24T13:08:14.872Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:06:20.464936+00:00",
-    "updated_at": "2026-10-10T16:06:20.464936+00:00"
+    "updated_at": "2026-12-24T13:08:14.872Z",
+    "image_url": "/images/products/storage-1791648363445-nui0k8.jpeg"
   },
   {
     "id": "aebe9bf8-719a-43eb-8b05-5fc6f606d5d4",
