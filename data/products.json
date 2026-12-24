@@ -338,7 +338,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791644498130-5ly23u.jpeg",
     "display_order": 13,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "25f9feb3-ac98-4886-8bb7-8c9c3b940513",
@@ -347,12 +347,13 @@
         "price": 85,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:01:43.051325+00:00"
+        "created_at": "2026-12-24T13:17:09.781Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:01:42.606729+00:00",
-    "updated_at": "2026-10-10T15:01:42.606729+00:00"
+    "updated_at": "2026-12-24T13:17:09.781Z",
+    "image_url": "/images/products/storage-1791644498130-5ly23u.jpeg"
   },
   {
     "id": "e22fae60-c9ed-408f-865a-6d35611c7056",
@@ -602,7 +603,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791645763803-hwqi0j.jpeg",
     "display_order": 20,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "f00d215c-9385-43c4-8ed2-21da6b5caa02",
@@ -611,7 +612,7 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T13:08:04.228Z"
+        "created_at": "2026-12-24T13:17:19.964Z"
       },
       {
         "id": "63c999b0-d303-4fc8-8c15-e7863f7b3f96",
@@ -620,12 +621,12 @@
         "price": 140,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-12-24T13:08:04.228Z"
+        "created_at": "2026-12-24T13:17:19.964Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:22:52.510237+00:00",
-    "updated_at": "2026-12-24T13:08:04.228Z",
+    "updated_at": "2026-12-24T13:17:19.964Z",
     "image_url": "/images/products/storage-1791645763803-hwqi0j.jpeg"
   },
   {
@@ -847,7 +848,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647071443-h47u8a.jpeg",
     "display_order": 28,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "cfdb27d8-2c43-49dc-a57b-b4f6dbee8098",
@@ -856,12 +857,13 @@
         "price": 75,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T15:44:45.868938+00:00"
+        "created_at": "2026-12-24T13:18:26.183Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:44:45.449367+00:00",
-    "updated_at": "2026-10-10T15:44:45.449367+00:00"
+    "updated_at": "2026-12-24T13:18:26.183Z",
+    "image_url": "/images/products/storage-1791647071443-h47u8a.jpeg"
   },
   {
     "id": "ea287fe9-3265-43f4-b8e3-f216cc8fe48a",
@@ -1091,7 +1093,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647828262-bbj8hz.jpeg",
     "display_order": 37,
     "is_visible": true,
-    "is_featured": true,
+    "is_featured": false,
     "sizes": [
       {
         "id": "9d42cee3-d63b-4e8d-80e6-ad90599d732a",
@@ -1100,26 +1102,26 @@
         "price": 60,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T13:03:07.679Z"
+        "created_at": "2026-12-24T13:19:06.325Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:57:25.165913+00:00",
-    "updated_at": "2026-12-24T13:03:07.679Z",
+    "updated_at": "2026-12-24T13:19:06.325Z",
     "image_url": "/images/products/storage-1791647828262-bbj8hz.jpeg"
   },
   {
     "id": "69fd4a63-3f86-4c5a-94f5-5a5ddce5e353",
     "category_id": "2dde8f03-fa24-4194-bd18-04288f5f6268",
-    "name_en": "Iced Tea",
-    "name_ar": "آيس تي",
+    "name_en": "Iced Flavored Tea",
+    "name_ar": "آيس تي نكهات",
     "description_en": "A refreshing chilled tea served over ice, with a smooth tea flavor and a crisp, cooling finish.",
     "description_ar": "شاي مثلج منعش يُقدّم مع مكعبات الثلج، بمذاق شاي ناعم ونهاية باردة ومنعشة.اطعم",
     "image": "/images/products/storage-1791647980620-3mgxwu.jpeg",
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791647980620-3mgxwu.jpeg",
     "display_order": 38,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "9bc7a339-c079-4a94-ba21-5e2dbc2b12a8",
@@ -1128,12 +1130,13 @@
         "price": 85,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:00:14.179219+00:00"
+        "created_at": "2026-12-24T13:20:15.550Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T15:59:51.415653+00:00",
-    "updated_at": "2026-10-10T15:59:51.415653+00:00"
+    "updated_at": "2026-12-24T13:20:15.550Z",
+    "image_url": "/images/products/storage-1791647980620-3mgxwu.jpeg"
   },
   {
     "id": "630e96e4-bfec-4c2e-90b2-3f29b552ea25",
@@ -1254,7 +1257,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791648363445-nui0k8.jpeg",
     "display_order": 42,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "5207b297-33e3-49f5-85d6-cb7b13404fa8",
@@ -1263,12 +1266,12 @@
         "price": 95,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T13:08:14.872Z"
+        "created_at": "2026-12-24T13:20:36.228Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:06:20.464936+00:00",
-    "updated_at": "2026-12-24T13:08:14.872Z",
+    "updated_at": "2026-12-24T13:20:36.228Z",
     "image_url": "/images/products/storage-1791648363445-nui0k8.jpeg"
   },
   {
@@ -1442,7 +1445,7 @@
     "name_ar": "كيوي",
     "description_en": "A refreshing kiwi drink with a vibrant green color, a naturally tangy-sweet flavor, and a smooth fruity texture, served chilled.",
     "description_ar": "مشروب كيوي منعش بلونه الأخضر المميز ومذاقه الفاكهي الذي يجمع بين الحلاوة والحموضة الخفيفة، بقوام ناعم ويُقدّم باردًا.",
-    "image": null,
+    "image": "/images/products/storage-1798118495874-qwjbe7.jpeg",
     "image_url_original": null,
     "display_order": 49,
     "is_visible": true,
@@ -1455,12 +1458,13 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:15:37.502819+00:00"
+        "created_at": "2026-12-24T13:21:37.001Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:15:37.109298+00:00",
-    "updated_at": "2026-10-10T16:15:37.109298+00:00"
+    "updated_at": "2026-12-24T13:21:37.001Z",
+    "image_url": "/images/products/storage-1798118495874-qwjbe7.jpeg"
   },
   {
     "id": "98a03580-4e39-4c01-99dd-6a2c93393078",
@@ -1500,7 +1504,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791649046542-vuws9k.jpeg",
     "display_order": 51,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "052299c3-e37e-4743-a212-e764afea5c47",
@@ -1509,12 +1513,13 @@
         "price": 175,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:17:38.61832+00:00"
+        "created_at": "2026-12-24T13:20:43.889Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:17:38.269267+00:00",
-    "updated_at": "2026-10-10T16:17:38.269267+00:00"
+    "updated_at": "2026-12-24T13:20:43.889Z",
+    "image_url": "/images/products/storage-1791649046542-vuws9k.jpeg"
   },
   {
     "id": "2b3a8ad4-fabe-450f-b428-89abd95d8646",
@@ -1716,7 +1721,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791649658004-q4rjie.jpeg",
     "display_order": 59,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "197c17c3-aa4e-40e9-b2f2-6db295bade50",
@@ -1725,12 +1730,12 @@
         "price": 120,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T13:03:36.347Z"
+        "created_at": "2026-12-24T13:21:47.477Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:27:46.128768+00:00",
-    "updated_at": "2026-12-24T13:03:36.347Z",
+    "updated_at": "2026-12-24T13:21:47.477Z",
     "image_url": "/images/products/storage-1791649658004-q4rjie.jpeg"
   },
   {
@@ -1960,7 +1965,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791650333349-cy3i55.jpeg",
     "display_order": 68,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "f1a81a08-b605-4021-a126-6a66313e6446",
@@ -1969,12 +1974,13 @@
         "price": 100,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T16:39:09.556032+00:00"
+        "created_at": "2026-12-24T13:22:09.190Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T16:39:09.141389+00:00",
-    "updated_at": "2026-10-10T16:39:09.141389+00:00"
+    "updated_at": "2026-12-24T13:22:09.190Z",
+    "image_url": "/images/products/storage-1791650333349-cy3i55.jpeg"
   },
   {
     "id": "8eb50c5d-a5a7-42c5-bdca-94b526f2b1a2",
@@ -2384,7 +2390,7 @@
     "image_url_original": "https://saxnhzpfwdhkpkmffbiy.supabase.co/storage/v1/object/public/menu-images/products/1791652033760-yopdwp.jpeg",
     "display_order": 83,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "b7d092f1-6172-4229-aa72-4b8538658a2e",
@@ -2393,7 +2399,7 @@
         "price": 150,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-10-10T17:07:38.410879+00:00"
+        "created_at": "2026-12-24T13:20:30.411Z"
       },
       {
         "id": "cba25a76-c23f-40bf-aea1-74e8aafe35b5",
@@ -2402,12 +2408,13 @@
         "price": 170,
         "display_order": 2,
         "is_available": true,
-        "created_at": "2026-10-10T17:07:38.410879+00:00"
+        "created_at": "2026-12-24T13:20:30.411Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-10-10T17:07:37.977249+00:00",
-    "updated_at": "2026-10-10T17:07:37.977249+00:00"
+    "updated_at": "2026-12-24T13:20:30.411Z",
+    "image_url": "/images/products/storage-1791652033760-yopdwp.jpeg"
   },
   {
     "id": "1d047e80-2bed-4d71-b3e0-1b38c1b2a30e",
@@ -3328,7 +3335,7 @@
     "image_url_original": null,
     "display_order": 117,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "409d6732-2fe7-4f89-94bc-b781c84e0e65",
@@ -3337,12 +3344,12 @@
         "price": 140,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T13:05:02.150Z"
+        "created_at": "2026-12-24T13:17:44.654Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T11:16:54.917Z",
-    "updated_at": "2026-12-24T13:05:02.150Z"
+    "updated_at": "2026-12-24T13:17:44.654Z"
   },
   {
     "id": "75554146-cf96-40e4-92cd-f814a4849ac4",
@@ -3645,7 +3652,7 @@
     "image_url_original": null,
     "display_order": 128,
     "is_visible": true,
-    "is_featured": false,
+    "is_featured": true,
     "sizes": [
       {
         "id": "4659c795-197e-489d-9e32-7a74bee505ec",
@@ -3654,11 +3661,11 @@
         "price": 130,
         "display_order": 1,
         "is_available": true,
-        "created_at": "2026-12-24T12:48:43.754Z"
+        "created_at": "2026-12-24T13:18:14.056Z"
       }
     ],
     "extra_ids": [],
     "created_at": "2026-12-24T12:48:43.754Z",
-    "updated_at": "2026-12-24T12:48:43.754Z"
+    "updated_at": "2026-12-24T13:18:14.056Z"
   }
 ]
